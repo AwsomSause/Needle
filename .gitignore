@@ -1,0 +1,6 @@
+pool/
+_site/
+cache/
+standalone.json
+featured.json
+tmpDuck/
